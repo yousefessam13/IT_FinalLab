@@ -1,0 +1,86 @@
+.page-welcome {
+    margin: 35px 0 30px;
+    padding: 30px 35px;
+    border-radius: 18px;
+    background: linear-gradient(110deg, #312e81, #4f46e5, #6366f1);
+    color: white;
+}
+
+.page-welcome h1 {
+    font-size: 27px;
+    margin: 12px 0 9px;
+}
+
+.page-welcome p {
+    color: #e0e7ff;
+    font-size: 13px;
+}
+
+
+.projects-section {
+    margin-top: 40px;
+}
+
+.projects-section .stats {
+    margin-bottom: 30px;
+}
+
+
+.status-badge {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    margin: 5px 0 10px;
+}
+
+.status-badge.pending {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.status-badge.in-progress {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.status-badge.completed {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+
+.project-card .project-actions {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.project-card button.manage-btn {
+    background: #4f46e5;
+}
+
+.project-card button.edit-btn {
+    background: #64748b;
+}
+
+.project-card button.delete-btn {
+    background: #dc2626;
+}
+
+.project-card button:hover {
+    opacity: 0.85;
+}
+
+
+@media (max-width: 750px) {
+    .page-welcome {
+        padding: 25px 20px;
+    }
+
+    .page-welcome h1 {
+        font-size: 21px;
+    }
+}

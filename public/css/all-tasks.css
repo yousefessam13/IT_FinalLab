@@ -1,0 +1,148 @@
+.page-welcome {
+    margin: 35px 0 30px;
+    padding: 30px 35px;
+    border-radius: 18px;
+    background: linear-gradient(110deg, #312e81, #4f46e5, #6366f1);
+    color: white;
+}
+
+.page-welcome h1 {
+    font-size: 27px;
+    margin: 12px 0 9px;
+}
+
+.page-welcome p {
+    color: #e0e7ff;
+    font-size: 13px;
+}
+
+.tasks-section {
+    margin-top: 40px;
+}
+
+.task-toolbar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.task-toolbar .search-box {
+    flex: 1;
+}
+
+.task-toolbar select {
+    background: white;
+    border: 1px solid #e8ebf2;
+    color: #475569;
+    padding: 0 13px;
+    border-radius: 10px;
+    font-size: 11px;
+    min-width: 145px;
+    cursor: pointer;
+}
+
+.tasks-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.task-card {
+    background: white;
+    border: 1px solid #e8ebf2;
+    border-radius: 14px;
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    transition: 0.2s;
+}
+
+.task-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px #1725540c;
+}
+
+.task-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.task-info h3 {
+    font-size: 15px;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.task-info p {
+    color: #8792a5;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.task-project,
+.task-deadline {
+    display: inline-block;
+    color: #64748b;
+    font-size: 11px;
+    margin-right: 15px;
+    margin-bottom: 5px;
+}
+
+.task-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.task-status {
+    padding: 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #f8fafc;
+    color: #334155;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.task-controls .delete-btn {
+    background: #fff1f2;
+    color: #dc2626;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.task-controls .delete-btn:hover {
+    background: #fee2e2;
+}
+
+@media (max-width: 750px) {
+    .page-welcome {
+        padding: 25px 20px;
+    }
+
+    .page-welcome h1 {
+        font-size: 21px;
+    }
+
+    .task-toolbar {
+        flex-direction: column;
+    }
+
+    .task-toolbar select {
+        padding: 13px;
+        width: 100%;
+    }
+
+    .task-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .task-controls {
+        width: 100%;
+    }
+}

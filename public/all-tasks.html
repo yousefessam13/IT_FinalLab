@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | My Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all-tasks.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">T</span>
+            <span>TaskFlow</span>
+        </a>
+
+        <div class="nav-label">WORKSPACE</div>
+
+        <nav>
+            <a href="index.html"><span class="nav-icon">▦</span> Dashboard</a>
+            <a href="projects.html"><span class="nav-icon">▤</span> My Projects</a>
+            <a href="all-tasks.html" class="active"><span class="nav-icon">✓</span> My Tasks</a>
+            <a href="calendar.html"><span class="nav-icon">▦</span> Calendar</a>
+            <a href="settings.html"><span class="nav-icon">⚙</span> Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-decoration">✦</div>
+            <h4>Stay Productive!</h4>
+            <p>Keep your projects organized and achieve your goals.</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <span class="breadcrumb">Workspace / Tasks</span>
+                <h2>My Tasks</h2>
+            </div>
+
+            <div class="user-info">
+                <div class="user-details">
+                    <span id="welcomeUser">Welcome Back!</span>
+                    <small>Personal Workspace</small>
+                </div>
+                <div class="avatar" id="userAvatar">U</div>
+                <button id="logoutBtn">Logout ↗</button>
+            </div>
+        </header>
+
+        <section class="page-welcome">
+            <span class="welcome-tag">TASK MANAGEMENT</span>
+            <h1>Manage Your Tasks ✓</h1>
+            <p>Track your daily activities and stay on top of your work.</p>
+        </section>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon">☷</div>
+                    <span class="stat-label">TOTAL TASKS</span>
+                </div>
+                <h2 id="totalTasks">0</h2>
+                <p>All tasks across projects</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon">◷</div>
+                    <span class="stat-label">IN PROGRESS</span>
+                </div>
+                <h2 id="inProgressTasks">0</h2>
+                <p>Tasks currently active</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon">✓</div>
+                    <span class="stat-label">COMPLETED</span>
+                </div>
+                <h2 id="completedTasks">0</h2>
+                <p>Successfully completed</p>
+            </div>
+
+        </section>
+
+        <section class="tasks-section">
+
+            <div class="section-header">
+                <div>
+                    <span class="section-subtitle">YOUR WORKLOAD</span>
+                    <h2>All Tasks</h2>
+                    <p>View and manage tasks from all your projects.</p>
+                </div>
+            </div>
+
+            <div class="task-toolbar">
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search tasks or projects..."
+                    >
+                </div>
+
+                <select id="statusFilter">
+                    <option value="All">All Statuses</option>
+                    <option value="Pending">Pending</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Completed">Completed</option>
+                </select>
+
+                <select id="sortFilter">
+                    <option value="newest">Newest First</option>
+                    <option value="oldest">Oldest First</option>
+                    <option value="deadline">Nearest Deadline</option>
+                </select>
+
+            </div>
+
+            <div id="tasksList" class="tasks-list">
+                <p class="empty-message">Loading tasks...</p>
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <p>© 2026 TaskFlow. Smart Project Management.</p>
+            <span>Built for productivity ✦</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="js/all-tasks.js"></script>
+
+</body>
+</html>

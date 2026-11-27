@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Settings</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/settings.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">T</span>
+            <span>TaskFlow</span>
+        </a>
+
+        <div class="nav-label">WORKSPACE</div>
+
+        <nav>
+            <a href="index.html"><span class="nav-icon">▦</span> Dashboard</a>
+            <a href="projects.html"><span class="nav-icon">▤</span> My Projects</a>
+            <a href="all-tasks.html"><span class="nav-icon">✓</span> My Tasks</a>
+            <a href="calendar.html"><span class="nav-icon">▦</span> Calendar</a>
+            <a href="settings.html" class="active"><span class="nav-icon">⚙</span> Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-decoration">✦</div>
+            <h4>Stay Productive!</h4>
+            <p>Keep your projects organized and achieve your goals.</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <span class="breadcrumb">Workspace / Settings</span>
+                <h2>Settings</h2>
+            </div>
+
+            <div class="user-info">
+                <div class="user-details">
+                    <span id="welcomeUser">Welcome Back!</span>
+                    <small>Personal Workspace</small>
+                </div>
+                <div class="avatar" id="userAvatar">U</div>
+                <button id="logoutBtn">Logout ↗</button>
+            </div>
+        </header>
+
+        <section class="settings-welcome">
+            <span class="welcome-tag">ACCOUNT MANAGEMENT</span>
+            <h1>Account Settings ⚙</h1>
+            <p>Manage your personal information and account security.</p>
+        </section>
+
+        <section class="settings-container">
+
+        
+            <div class="settings-card">
+
+                <div class="settings-card-header">
+                    <div class="settings-icon">👤</div>
+                    <div>
+                        <h2>Profile Information</h2>
+                        <p>Update your personal account information.</p>
+                    </div>
+                </div>
+
+                <form id="profileForm">
+
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input
+                            type="text"
+                            id="username"
+                            required
+                            placeholder="Enter your username"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            required
+                            placeholder="Enter your email"
+                        >
+                    </div>
+
+                    <button type="submit" class="save-btn">
+                        Save Changes
+                    </button>
+
+                </form>
+
+                <p id="profileMessage" class="form-message"></p>
+
+            </div>
+
+        
+            <div class="settings-card">
+
+                <div class="settings-card-header">
+                    <div class="settings-icon">🔒</div>
+                    <div>
+                        <h2>Change Password</h2>
+                        <p>Keep your account secure with a strong password.</p>
+                    </div>
+                </div>
+
+                <form id="passwordForm">
+
+                    <div class="form-group">
+                        <label for="currentPassword">Current Password</label>
+                        <input
+                            type="password"
+                            id="currentPassword"
+                            required
+                            placeholder="Enter current password"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="newPassword">New Password</label>
+                        <input
+                            type="password"
+                            id="newPassword"
+                            required
+                            minlength="8"
+                            placeholder="Minimum 8 characters"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm New Password</label>
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            required
+                            minlength="8"
+                            placeholder="Confirm new password"
+                        >
+                    </div>
+
+                    <button type="submit" class="save-btn">
+                        Update Password
+                    </button>
+
+                </form>
+
+                <p id="passwordMessage" class="form-message"></p>
+
+            </div>
+
+     
+            <div class="settings-card account-card">
+
+                <div class="settings-card-header">
+                    <div class="settings-icon">ℹ️</div>
+                    <div>
+                        <h2>Account Information</h2>
+                        <p>Details about your TaskFlow account.</p>
+                    </div>
+                </div>
+
+                <div class="account-details">
+
+                    <div class="account-row">
+                        <span>Account ID</span>
+                        <strong id="accountId">Loading...</strong>
+                    </div>
+
+                    <div class="account-row">
+                        <span>Username</span>
+                        <strong id="accountUsername">Loading...</strong>
+                    </div>
+
+                    <div class="account-row">
+                        <span>Email</span>
+                        <strong id="accountEmail">Loading...</strong>
+                    </div>
+
+                    <div class="account-row">
+                        <span>Created At</span>
+                        <strong id="createdAt">Loading...</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <p>© 2026 TaskFlow. Smart Project Management.</p>
+            <span>Built for productivity ✦</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="js/settings.js"></script>
+</body>
+</html>

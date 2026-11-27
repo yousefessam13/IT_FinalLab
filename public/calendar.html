@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Calendar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/calendar.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">T</span>
+            <span>TaskFlow</span>
+        </a>
+
+        <div class="nav-label">WORKSPACE</div>
+
+        <nav>
+            <a href="index.html"><span class="nav-icon">▦</span> Dashboard</a>
+            <a href="projects.html"><span class="nav-icon">▤</span> My Projects</a>
+            <a href="all-tasks.html"><span class="nav-icon">✓</span> My Tasks</a>
+            <a href="calendar.html" class="active"><span class="nav-icon">▦</span> Calendar</a>
+            <a href="settings.html"><span class="nav-icon">⚙</span> Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-decoration">✦</div>
+            <h4>Stay Productive!</h4>
+            <p>Keep your projects organized and achieve your goals.</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <span class="breadcrumb">Workspace / Calendar</span>
+                <h2>Calendar</h2>
+            </div>
+
+            <div class="user-info">
+                <div class="user-details">
+                    <span id="welcomeUser">Welcome Back!</span>
+                    <small>Personal Workspace</small>
+                </div>
+                <div class="avatar" id="userAvatar">U</div>
+                <button id="logoutBtn">Logout ↗</button>
+            </div>
+        </header>
+
+        <section class="calendar-welcome">
+            <span class="welcome-tag">TIME MANAGEMENT</span>
+            <h1>Plan Your Schedule 📅</h1>
+            <p>Keep track of your project and task deadlines.</p>
+        </section>
+
+        <section class="calendar-layout">
+
+            <div class="calendar-panel">
+
+                <div class="calendar-header">
+                    <div>
+                        <span class="section-subtitle">YOUR SCHEDULE</span>
+                        <h2 id="monthYear">Loading...</h2>
+                    </div>
+
+                    <div class="calendar-navigation">
+                        <button id="prevMonth" aria-label="Previous month">‹</button>
+                        <button id="todayBtn">Today</button>
+                        <button id="nextMonth" aria-label="Next month">›</button>
+                    </div>
+                </div>
+
+                <div class="calendar-legend">
+                    <span><i class="legend-project"></i> Projects</span>
+                    <span><i class="legend-task"></i> Tasks</span>
+                </div>
+
+                <div class="calendar-grid" id="calendarGrid">
+                    <p class="empty-message">Loading calendar...</p>
+                </div>
+
+            </div>
+
+            <aside class="events-panel">
+
+                <div class="events-heading">
+                    <span class="section-subtitle">SCHEDULE DETAILS</span>
+                    <h2 id="selectedDateTitle">Upcoming Events</h2>
+                    <p id="selectedDateDescription">Your next deadlines</p>
+                </div>
+
+                <div id="eventsList" class="events-list">
+                    <p class="empty-message">Loading events...</p>
+                </div>
+
+            </aside>
+
+        </section>
+
+        <footer class="footer">
+            <p>© 2026 TaskFlow. Smart Project Management.</p>
+            <span>Built for productivity ✦</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="js/calendar.js"></script>
+</body>
+</html>

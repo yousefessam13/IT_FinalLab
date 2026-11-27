@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">T</span>
+            <span>TaskFlow</span>
+        </a>
+
+        <div class="nav-label">WORKSPACE</div>
+
+        <nav>
+            <a href="index.html" class="active">
+                <span class="nav-icon">▦</span> Dashboard
+            </a>
+            <a href="projects.html">
+                <span class="nav-icon">▤</span> My Projects
+            </a>
+            <a href="all-tasks.html">
+                <span class="nav-icon">✓</span> My Tasks
+            </a>
+            <a href="calendar.html">
+                <span class="nav-icon">▦</span> Calendar
+            </a>
+            <a href="settings.html">
+                <span class="nav-icon">⚙</span> Settings
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-decoration">✦</div>
+            <h4>Stay Productive!</h4>
+            <p>Keep your projects organized and achieve your goals.</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <span class="breadcrumb">Workspace / Overview</span>
+                <h2>Dashboard</h2>
+            </div>
+
+            <div class="user-info">
+                <div class="user-details">
+                    <span id="welcomeUser">Welcome Back!</span>
+                    <small>Personal Workspace</small>
+                </div>
+
+                <div class="avatar" id="userAvatar">U</div>
+                <button id="logoutBtn">Logout ↗</button>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <span class="welcome-tag">YOUR WORKSPACE</span>
+                <h1>Good to see you! <span>👋</span></h1>
+                <p>Here's an overview of your projects and productivity.</p>
+            </div>
+            <div class="welcome-decoration">✦</div>
+        </section>
+        <section class="stats">
+
+            <div class="stat-card projects-stat">
+                <div class="stat-top">
+                    <div class="stat-icon">▦</div>
+                    <span class="stat-label">PROJECTS</span>
+                </div>
+                <h2 id="totalProjects">0</h2>
+                <p>Total projects in your workspace</p>
+            </div>
+
+            <div class="stat-card tasks-stat">
+                <div class="stat-top">
+                    <div class="stat-icon">☷</div>
+                    <span class="stat-label">TASKS</span>
+                </div>
+                <h2 id="totalTasks">0</h2>
+                <p>Tasks across all projects</p>
+            </div>
+
+            <div class="stat-card completed-stat">
+                <div class="stat-top">
+                    <div class="stat-icon">✓</div>
+                    <span class="stat-label">COMPLETED</span>
+                </div>
+                <h2 id="completedTasks">0</h2>
+                <p>Tasks successfully completed</p>
+            </div>
+
+        </section>
+
+        <section class="dashboard-section">
+            <div class="section-heading">
+                <div>
+                    <span class="section-subtitle">GET THINGS DONE</span>
+                    <h2>Quick Actions</h2>
+                </div>
+            </div>
+
+            <div class="quick-actions">
+                <button id="quickAddProject" class="quick-action">
+                    <span class="quick-action-icon">＋</span>
+                    <span>
+                        <strong>New Project</strong>
+                        <small>Create a project</small>
+                    </span>
+                </button>
+
+                <button id="quickAddTask" class="quick-action">
+                    <span class="quick-action-icon">✓</span>
+                    <span>
+                        <strong>New Task</strong>
+                        <small>Add a task to a project</small>
+                    </span>
+                </button>
+
+                <a href="calendar.html" class="quick-action">
+                    <span class="quick-action-icon">▦</span>
+                    <span>
+                        <strong>View Calendar</strong>
+                        <small>Check your deadlines</small>
+                    </span>
+                </a>
+
+                <a href="all-tasks.html" class="quick-action">
+                    <span class="quick-action-icon">☷</span>
+                    <span>
+                        <strong>All Tasks</strong>
+                        <small>Manage your tasks</small>
+                    </span>
+                </a>
+            </div>
+        </section>
+        <section class="dashboard-section">
+            <div class="section-heading">
+                <div>
+                    <span class="section-subtitle">YOUR PERFORMANCE</span>
+                    <h2>Task Progress</h2>
+                    <p>Track how much work you have completed.</p>
+                </div>
+            </div>
+
+            <div class="progress-card">
+                <div class="progress-info">
+                    <div>
+                        <strong id="progressPercentage">0%</strong>
+                        <p>Overall completion</p>
+                    </div>
+
+                    <div class="progress-numbers">
+                        <span id="progressCompleted">0 completed</span>
+                        <span id="progressRemaining">0 remaining</span>
+                    </div>
+                </div>
+
+                <div class="progress-track">
+                    <div id="progressBar" class="progress-fill"></div>
+                </div>
+            </div>
+        </section>
+        <section class="dashboard-section" id="projects">
+
+            <div class="section-heading section-heading-row">
+                <div>
+                    <span class="section-subtitle">ORGANIZE YOUR WORK</span>
+                    <h2>Recent Projects</h2>
+                    <p>Your latest projects in one place.</p>
+                </div>
+
+                <a href="projects.html" class="view-all-link">View All Projects →</a>
+            </div>
+
+            <div id="projectsList" class="projects-list">
+                <p class="empty-message">Loading projects...</p>
+            </div>
+        </section>
+        <section class="dashboard-section">
+            <div class="section-heading section-heading-row">
+                <div>
+                    <span class="section-subtitle">STAY ON TRACK</span>
+                    <h2>Recent Tasks</h2>
+                    <p>Your latest tasks across all projects.</p>
+                </div>
+
+                <a href="all-tasks.html" class="view-all-link">View All Tasks →</a>
+            </div>
+
+            <div id="recentTasksList" class="dashboard-list">
+                <p class="empty-message">Loading tasks...</p>
+            </div>
+        </section>
+        <section class="dashboard-section">
+            <div class="section-heading section-heading-row">
+                <div>
+                    <span class="section-subtitle">PLAN AHEAD</span>
+                    <h2>Upcoming Deadlines</h2>
+                    <p>Keep an eye on your upcoming work.</p>
+                </div>
+
+                <a href="calendar.html" class="view-all-link">Open Calendar →</a>
+            </div>
+
+            <div id="upcomingDeadlines" class="dashboard-list">
+                <p class="empty-message">Loading deadlines...</p>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>© 2026 TaskFlow. Smart Project Management.</p>
+            <span>Built for productivity ✦</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

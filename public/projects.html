@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | My Projects</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/projects.css">
+</head>
+<body>
+
+<div class="app-container">
+
+  
+    <aside class="sidebar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">T</span>
+            <span>TaskFlow</span>
+        </a>
+
+        <div class="nav-label">WORKSPACE</div>
+
+        <nav>
+            <a href="index.html">
+                <span class="nav-icon">▦</span>
+                Dashboard
+            </a>
+
+            <a href="projects.html" class="active">
+                <span class="nav-icon">▤</span>
+                My Projects
+            </a>
+
+            <a href="all-tasks.html">
+                <span class="nav-icon">✓</span>
+                My Tasks
+            </a>
+
+            <a href="calendar.html">
+                <span class="nav-icon">▦</span>
+                Calendar
+            </a>
+
+            <a href="settings.html">
+                <span class="nav-icon">⚙</span>
+                Settings
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-decoration">✦</div>
+            <h4>Stay Productive!</h4>
+            <p>Keep your projects organized and achieve your goals.</p>
+        </div>
+
+    </aside>
+
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <span class="breadcrumb">Workspace / Projects</span>
+                <h2>My Projects</h2>
+            </div>
+
+            <div class="user-info">
+
+                <div class="user-details">
+                    <span id="welcomeUser">Welcome Back!</span>
+                    <small>Personal Workspace</small>
+                </div>
+
+                <div class="avatar" id="userAvatar">U</div>
+
+                <button id="logoutBtn">Logout ↗</button>
+
+            </div>
+
+        </header>
+
+    
+        <section class="page-welcome">
+            <div>
+                <span class="welcome-tag">PROJECT MANAGEMENT</span>
+                <h1>Manage Your Projects 📁</h1>
+                <p>Create, organize, and track all your projects in one place.</p>
+            </div>
+        </section>
+
+     
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon">▦</div>
+                    <span class="stat-label">TOTAL PROJECTS</span>
+                </div>
+                <h2 id="totalProjects">0</h2>
+                <p>All your projects</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon">◷</div>
+                    <span class="stat-label">IN PROGRESS</span>
+                </div>
+                <h2 id="inProgressProjects">0</h2>
+                <p>Projects currently active</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon">✓</div>
+                    <span class="stat-label">COMPLETED</span>
+                </div>
+                <h2 id="completedProjects">0</h2>
+                <p>Successfully completed</p>
+            </div>
+
+        </section>
+
+
+        <section class="projects-section">
+
+            <div class="section-header">
+
+                <div>
+                    <span class="section-subtitle">YOUR WORKSPACE</span>
+                    <h2>All Projects</h2>
+                    <p>View and manage your projects.</p>
+                </div>
+
+                <button id="addProjectBtn" class="add-project-btn">
+                    + New Project
+                </button>
+
+            </div>
+
+   
+            <div class="project-toolbar">
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search projects..."
+                    >
+                </div>
+
+                <select id="statusFilter">
+                    <option value="All">All Statuses</option>
+                    <option value="Pending">Pending</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Completed">Completed</option>
+                </select>
+
+                <select id="sortFilter">
+                    <option value="newest">Newest First</option>
+                    <option value="oldest">Oldest First</option>
+                    <option value="deadline">Nearest Deadline</option>
+                </select>
+
+            </div>
+
+            <div id="projectsList" class="projects-list">
+                <p class="empty-message">Loading projects...</p>
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <p>© 2026 TaskFlow. Smart Project Management.</p>
+            <span>Built for productivity ✦</span>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/projects.js"></script>
+
+</body>
+</html>
